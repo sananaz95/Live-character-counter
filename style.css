@@ -1,0 +1,16 @@
+body{
+   text-align: center;
+   text-align: center;
+    padding-top:100px; 
+    background-color:  #3e71b4;
+}
+textarea{
+    background-color:#93c5fd;
+    color:rgb(15, 70, 51);
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 300;
+}
